@@ -1,1 +1,0 @@
-![Games page](https://i.ibb.co/DzrMfzz/image.png)
